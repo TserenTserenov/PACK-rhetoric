@@ -10,7 +10,8 @@
 #
 # Scheduled via:
 #   launchd: com.iwe.rhetoric-miner.plist (Mac, 02:00 MSK = 23:00 UTC)
-#   systemd: rhetoric-miner.timer (tsekh-1, 02:00 MSK)
+#   systemd: rhetoric-miner.timer (tsekh-1, 23:00 UTC), declared in iwe-server-config
+#            instances/tsekh-1/user-timers.nix since 14.12.2026 (WP-627); not copied by hand
 
 set -euo pipefail
 

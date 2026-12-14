@@ -48,8 +48,8 @@ scripts/                        — M-RM майнинг
 ├── rhetoric-miner.py           — основной скрипт (DP.SC.149)
 ├── rhetoric-miner.sh           — bash обёртка (lock + git)
 ├── com.iwe.rhetoric-miner.plist — launchd Mac (02:00 МСК)
-├── rhetoric-miner.service      — systemd tsekh-1
-├── rhetoric-miner.timer        — systemd timer (23:00 UTC)
+├── (systemd tsekh-1: rhetoric-miner.timer, 23:00 UTC — объявлен в iwe-server-config
+│    instances/tsekh-1/user-timers.nix, с 14.12.2026, РП-627)
 └── prompts/extract-illustration.md — промпт M-RM
 
 templates/illustration-card.md  — шаблон для ручного добавления
